@@ -2,14 +2,20 @@
 kind: reference
 audience: dual
 loads: on-demand
-version: 1.0.0
-source: Lauren Tan《All Code Is Slop (Except Mine)》AI Engineer CODE 2026 + 2026-12 一个 Electron + Vue 3 桌面 App 的接入实战
+version: 1.1.0
+source: Lauren Tan《All Code Is Slop (Except Mine)》AI Engineer CODE 2026 + 2026-12 一个 Electron + Vue 3 桌面 App 的接入实战 + 2026-12-24 AiWorkspace 任务类型统计
 ---
 
 # AI 工程实践：从证据到确定性门禁
 
 > 用途：给一个仓库做「AI 写的代码靠什么保证质量」的系统体检，并把结论做成可执行的改造清单。
 > 一句话：高吞吐 coding agent 的前提不是更多提示词，而是把低信任环境逐层改成高信任环境——把每一次纠错变成可执行检查。
+
+## 零、底线：代码任务是默认工程交付，不是可谈判项（2026-12-24）
+
+在 AI 协同里，代码修改、运行验证、交付 diff 是工程工作本身，不是“要不要做”的附加项。范围、优先级、环境准备可以谈；是否真的改代码、是否运行验证、是否交 diff 不能砍。
+
+评估 agent / AGENTS 配置时，也必须包含真实代码改动任务；只评问答、方案或最终文字，会漏掉主要工作形态。
 
 ## 一、信任倒金字塔（先投上面两层）
 
