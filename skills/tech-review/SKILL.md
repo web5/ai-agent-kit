@@ -67,6 +67,8 @@ version: 1.1.0
 
 详细标准见 `references/design-principles.md`；辨证问题见 `../rd-plan/references/thinking-checklist.md`；逐项检查见 `references/review-checklist.md`。
 
+> 架构设计 / 合理性评估先走 `architecture-design-review`（质量目标 → 场景 → 6 维 0/1/2 + 证据 → ADR + fitness）；它的评估卡/ADR 作为本审查的输入。
+
 ---
 
 ## 输出格式
@@ -106,3 +108,4 @@ version: 1.1.0
 
 - `references/design-principles.md` — 设计原则详解
 - `references/review-checklist.md` — 审查清单
+- `../architecture-design-review/SKILL.md` — 架构设计 / 合理性评估（本审查的上游）

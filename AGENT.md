@@ -94,6 +94,7 @@
 | 并行分派 | 多个子任务可并行 | `skills/rd-digital-agent` §多 Agent 协作团队模式 |
 | 隔离工作区（worktree） | 需隔离或并行改多处 | `skills/rd-execute` 隔离约定 |
 | 请审 / 接审 | 提交前请审、收到评审意见 | `skills/rd-review` |
+| 架构设计与合理性评估（目标 → 场景 → 6 维 → fitness） | 架构怎么设计 / 模块怎么拆 / 技术选型 / 评估架构 / 架构债 | `skills/architecture-design-review/SKILL.md` |
 | **效率产出**（简历 / 刷题页） | 简历转 A4 PDF、md 转刷题卡片 HTML | `skills/resume-pdf-pipeline`、`skills/md-flashcards` |
 
 > 投研（A股）/ 热点资讯 / **视觉设计**（品牌 token、头像、icon、logo、界面出稿、前端判据）属私人资产，真源在 `~/skills/`，不在本 Kit 登记（见 §资产分层「私人资产」行）。涉及时经 `~/.workbuddy/skills/` 软链调用，不假设本仓库内有。

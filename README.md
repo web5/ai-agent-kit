@@ -20,6 +20,7 @@ ai-agent-kit/
 │   ├── test-verification/      #   测试验证（独立第三方盲测，对开发/需求质疑）
 │   ├── ux-prototype-designer/  #   UX 原型交互设计师（需求→可点击交互 HTML 原型稿 + 独立交互质检）
 │   ├── tech-review/            #   方案/结构/数据/安全审查
+│   ├── architecture-design-review/ # 架构设计 / 合理性评估（质量目标 → 场景 → 6 维 → ADR → fitness）
 │   ├── systematic-debugging/   #   系统化调试（四阶段根因分析）
 │   ├── incremental-refactoring/  # 测试保护下的增量重构
 │   ├── code-explore/           #   代码库探索（索引优先/影响面分析）

@@ -74,6 +74,10 @@ loads: references/（见文末「共享参考文档」表）
   │                                      `rd-execute` 完成验证门（对照 V1…Vn）
   │
   ├─ "X 在哪实现" / 理解项目结构 ──────→ skills/code-explore（只读探索）
+  ├─ "架构怎么设计" / "模块怎么拆" / "新功能放哪" / "架构合理吗" ─→ skills/architecture-design-review
+  │                                         ↓ ADR / 评估卡 / fitness 清单
+  │                                      tech-review（审方案）→ rd-plan
+  │
   │
   ├─ 小改动 / "修 bug" / 简单任务 ─────→ skills/rd-execute（直连，仍须最小计划+方案，原型稿按 rd-plan 判定可省）
   │                                         ↓
@@ -107,6 +111,7 @@ loads: references/（见文末「共享参考文档」表）
 | 重构 | `incremental-refactoring` | 测试保护下小步重构 |
 | 探索 | `code-explore` | 代码库理解与影响面分析（只读） |
 | 审查 | `tech-review` | 方案/结构/安全多维度审查 |
+| 架构 | `architecture-design-review` | 架构设计 / 合理性评估：质量目标 → 场景 → 6 维 → 选项 → ADR + fitness |
 | 效率 | `resume-pdf-pipeline` | 简历 markdown → A4 专业排版 PDF（投递版） |
 | 效率 | `md-flashcards` | Markdown 题库 / 笔记 → 可交互刷题卡片 HTML（本地搜索 + 掌握进度） |
 
