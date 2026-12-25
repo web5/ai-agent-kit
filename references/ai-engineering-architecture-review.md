@@ -10,6 +10,7 @@ source: 2026-12-25；ISO/IEC 25010 · coupling/cohesion · Connascence · ATAM �
 
 > 配套：[行为规范](./ai-engineering-standard.md)（L0）· [技术栈接入](./ai-engineering-stack-access.md) · [验证层](./ai-engineering-verification.md) · [度量与治理](./ai-engineering-metrics-governance.md)
 > 这份回答：**怎么判断一个架构合不合理？拿什么证据？**
+> 执行手册：[`skills/architecture-design-review/SKILL.md`](../skills/architecture-design-review/SKILL.md)（设计 / 评估两模式；本文件是判据真源，skill 不复制判据）
 
 ## 0. 一句话
 

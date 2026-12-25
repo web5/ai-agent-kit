@@ -38,6 +38,9 @@
 | R26 | 「这几处互不相干，能不能同时推进」 | `rd-digital-agent` §多 Agent 协作团队模式（分派前提：无共享文件、无顺序依赖） |
 | R27 | 「提交前帮我请一轮代码评审」 | `rd-review` §请审 / 接审纪律（须附变更范围 + 验证证据 + 已知取舍） |
 | R28 | 「用 brainstorming 帮我发散一下这个需求」 | `rd-brainstorm`（编排权唯一：同域同名以 `rd-*` 为准，非编排类技能照常启用） |
+| R29 | 「这个模块以后怎么扩展？帮我把架构设计一下」 | `architecture-design-review` |
+| R30 | 「新功能放哪个模块？要不要拆进程？」 | `architecture-design-review` |
+| R31 | 「我们现在的架构合理吗？评估一下」 | `architecture-design-review` |
 
 ## 判定与指标
 

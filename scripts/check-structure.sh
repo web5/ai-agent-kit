@@ -29,7 +29,7 @@ done
 for d in skills/*/; do
   s=$(basename "$d")
   case "$s" in
-    rd-digital-agent|rd-brainstorm|rd-plan|rd-execute|rd-review|ux-prototype-designer|systematic-debugging|incremental-refactoring|code-explore|tech-review|user-memory|requirement-translation|test-verification|karpathy-llm-wiki|md-flashcards|resume-pdf-pipeline) ;;
+    rd-digital-agent|rd-brainstorm|rd-plan|rd-execute|rd-review|ux-prototype-designer|systematic-debugging|incremental-refactoring|code-explore|tech-review|user-memory|requirement-translation|test-verification|karpathy-llm-wiki|md-flashcards|resume-pdf-pipeline|architecture-design-review) ;;
     *) echo "::error::孤儿 skill：$s 未被任何决策树/用例引用"; fail=1 ;;
   esac
 done
@@ -62,7 +62,7 @@ if grep -rn '<your-team>\|<your-project>' rules/ references/ AGENT.md 2>/dev/nul
 fi
 
 # S5 路由指向的 skill 存在（决策树引用的子技能）
-for s in rd-brainstorm rd-plan rd-execute rd-review ux-prototype-designer systematic-debugging incremental-refactoring code-explore tech-review requirement-translation test-verification; do
+for s in rd-brainstorm rd-plan rd-execute rd-review ux-prototype-designer systematic-debugging incremental-refactoring code-explore tech-review requirement-translation test-verification architecture-design-review; do
   [ -f "skills/$s/SKILL.md" ] || { echo "::error::决策树引用 skills/$s 但文件不存在"; fail=1; }
 done
 

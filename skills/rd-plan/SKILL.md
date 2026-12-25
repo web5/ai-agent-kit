@@ -20,6 +20,7 @@ loads: references/thinking-checklist.md
 - 用户确认了 brainstorm 中的方案
 - 用户说"拆任务"、"细化"、"出计划"
 - 有明确需求需要分解为多个步骤
+- 需求涉及架构 / 选型 / 跨模块 / 新模块 / 改契约 → 先走 `architecture-design-review`（把 ADR / fitness 放进 design.md）
 
 ## 工作流
 
@@ -45,7 +46,7 @@ loads: references/thinking-checklist.md
     - 由用户拍板：本次是否需要原型稿。
     - 若需要，按任务类型产出：
         - UI 类 → 页面规格书（page-spec，含布局 / 交互 / 视觉）
-        - 非 UI / 架构类 → 架构图 / 接口契约 / 时序图
+        - 非 UI / 架构类 → 先走 `architecture-design-review`（质量目标 → 场景 → 选项 → ADR + fitness），架构图 / 接口契约 / 时序图归它
     - 需「可点击交互 HTML」原型时 → **转交独立 UX 角色 `ux-prototype-designer` 产出**（角色职责与质检见其 SKILL / `references/ux-review-checklist.md`），叠加项目层原型稿 scaffold（如有，见项目上下文）。本环节不直接产出 UI 类可点击原型。
     - 原型稿目标端（桌面 Web / 移动 H5 / App / 小程序 / 定制落地页）由 UX 角色在工作流起始确认：已明确则回显，未明确则给建议并列待用户拍板；形态细节见其 `references/prototype-common.md` §三，此处不重复定义。
     - 判定结果与产出状态写入 TODO 列表（如 `原型稿: 需要(已确认) / 不需要`），供 rd-execute 入口校验。
