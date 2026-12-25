@@ -40,7 +40,7 @@ ai-agent-kit/
 ├── references/
 │   ├── ai-methodology.md                   # 完整方法论（8 节，可当 PPT 大纲）
 │   ├── ai-engineering-practices.md         # AI 工程实践方法论（信任倒金字塔 / 审计 / 门禁）
-│   ├── ai-engineering-standard.md          # AI 工程实践 · 行为规范（N1–N16，可判定条款）
+│   ├── ai-engineering-standard.md          # AI 工程实践 · 行为规范（N1–N18，可判定条款）
 │   ├── ai-engineering-stack-access.md      # AI 工程实践 · 技术栈接入规范（5 栈 × 7 段）
 │   ├── ai-engineering-verification.md      # AI 工程实践 · 验证层规范（证据分档 E0–E3）
 │   ├── ai-engineering-metrics-governance.md # AI 工程实践 · 度量与治理
