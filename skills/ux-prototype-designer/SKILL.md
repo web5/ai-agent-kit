@@ -113,9 +113,10 @@ loads: references/prototype-common.md, references/demo-control-panel.md, referen
 
 - 🔴 **两端 token 勿混用**：admin 稿出现 `--page-bg` / `--brand-txt` / `--card`，或桌面稿冒小程序胶囊 / TabBar → 串端，打回。
 - 🔴 品牌橙 `#F97316` 白底对比度仅 **2.9:1**，**不得作正文文本色**；文本 / 选中态取 `--brand-txt` `#EA580C`（4.9:1 过 AA）。
-- 详细设计判据（层级 E / 间距 F / 色彩 G / 状态 S / 文案 H / 端差异 I / 反模式 X）见 `web_system/docs/ui/design-system.md`，**按条目编号引用，不复制到本 skill**（防两份事实来源漂移）。
+- 详细设计判据（层级 E / 间距 F / 色彩 G / 状态 S / 文案 H / 端差异 I / 提示与图标 T / 反模式 X）见 `web_system/docs/ui/design-system.md`，**按条目编号引用，不复制到本 skill**（防两份事实来源漂移）。
 - 关键结构元素打 `data-dr="<key>"` 锚点（页头 / 主操作 / 状态区 / 列表容器），实现侧同名同语义，供 `design-reviewer` 比对；改名 / 删除须两侧同步并登记。
 - 单图标走 `icon-design-pipeline`（SVG 唯一真源 + 显示尺寸反推），不在本角色内生成。
+- helper 说明收 icon tip、按钮 icon 不得省（T1–T2）；规格书的「提示与图标」节必须写清 icon / 触发 / 文案 / `aria-label`。
 
 ## 独立交互质检（本角色的质量门）
 
