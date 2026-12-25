@@ -12,6 +12,7 @@ source: 2026-12-25 web_system AI 工程实践落地（信任倒金字塔）；�
 > **核心思想：Lauren Tan 的「信任倒金字塔」**——先把能确定性拦住的那几层补齐，文档规则放最后。本规范用「必须 / 应该 / 不得」把这些要求写成可判定的条款。
 > 性质：**规范性（Normative）** — 只写「必须 / 应该 / 不得」；方法、案例、审计步骤在 `ai-agent-kit/references/ai-engineering-practices.md`（不复述）。
 > 适用：本工作区内所有由 AI（或人）提交的代码变更。
+> 配套：[技术栈接入规范](./ai-engineering-stack-access.md) · [验证层规范](./ai-engineering-verification.md) · [度量与治理](./ai-engineering-metrics-governance.md)
 
 ## 1. 用语
 
