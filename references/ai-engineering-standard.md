@@ -2,13 +2,13 @@
 kind: reference
 audience: dual
 loads: on-demand
-version: 0.2.0
+version: 0.3.0
 source: 2026-12-25 web_system AI 工程实践落地（信任倒金字塔）；对齐 Lauren Tan《All Code Is Slop (Except Mine)》AI Engineer CODE 2026
 ---
 
 # AI 工程实践 · 行为规范 v0.1
 
-> 状态：已定稿 v0.2 ｜ 2026-12-25
+> 状态：已定稿 v0.3 ｜ 2026-12-25
 > **核心思想：Lauren Tan 的「信任倒金字塔」**——先把能确定性拦住的那几层补齐，文档规则放最后。本规范用「必须 / 应该 / 不得」把这些要求写成可判定的条款。
 > 性质：**规范性（Normative）** — 只写「必须 / 应该 / 不得」；方法、案例、审计步骤在 `ai-agent-kit/references/ai-engineering-practices.md`（不复述）。
 > 适用：本工作区内所有由 AI（或人）提交的代码变更。
@@ -69,6 +69,13 @@ source: 2026-12-25 web_system AI 工程实践落地（信任倒金字塔）；�
 | **N15** | 必须 | 确需临时止血（线上事故等）时，写明「这是临时 → 长期方案是什么 → owner → 到期」，登记欠账；到期未补 = 违规。 |
 | **N16** | 应该 | 提方案时先给长期方案（含代价 / 工期），不得只给「先这样最快」；给备选时标注哪一个才是长期。 |
 
+### 2.7 设计规范（不降级实现）
+
+| # | 强度 | 条款 |
+|---|---|---|
+| **N17** | 必须 | 设计规范 / 原型里定好的交互模式，实现必须照做，**不得降级成更省事的样子**。例：解释性说明要收进 helper（info 图标 + tooltip，hover/focus 可见），不得把说明文字常驻平铺在外面；原型里带 icon 的按钮不得只剩文字。 |
+| **N18** | 必须 | 图标用设计系统的图标集（如 AppIcon / tokens），**不得用 emoji**；icon-only 按钮必须有 `aria-label` + `title`。icon 是设计的一部分，不是装饰性可选项。 |
+
 ## 3. 判定与豁免
 
 - 每条 MUST 都要有**判据锚点**：可执行检查（脚本 / 测试 / CI step）或结构事实（文件 / 字段 / 配置）。
@@ -81,7 +88,7 @@ source: 2026-12-25 web_system AI 工程实践落地（信任倒金字塔）；�
 | 文档 | 角色 |
 |---|---|
 | `ai-agent-kit/references/ai-engineering-practices.md` v1.1.0 | 方法 / 案例 / 审计清单（How） |
-| **本文件** | 行为规范（What，N1–N16） |
+| **本文件** | 行为规范（What，N1–N18） |
 | [技术栈接入规范](./ai-engineering-stack-access.md) | 每种栈「必配什么检查」的清单（L1） |
 | [验证层规范](./ai-engineering-verification.md) · [度量与治理](./ai-engineering-metrics-governance.md) | 第 3 层证据 / 指标与治理 |
 | 仓库 `docs/协作指令速查.md` §7 + 门禁脚本 | 仓库落地（L2，含具体命令 / 数字 / 路径） |
@@ -91,3 +98,4 @@ source: 2026-12-25 web_system AI 工程实践落地（信任倒金字塔）；�
 - 新增 / 修改条款：在 ai-agent-kit 提 PR，版本号 +1，并在变更日志写原因。
 - v0.1（2026-12-25）：首版草案（N1–N13，N12 保留为 SHOULD）。
 - v0.2（2026-12-25）：加 N14–N16「长期方案（不拿补丁过关）」——用户反馈：AI 经常推荐临时方案。
+- v0.3（2026-12-25）：加 N17–N18「设计规范（不降级实现）」——用户反馈：helper 说明被平铺在外、按钮只给文字不给 icon。
