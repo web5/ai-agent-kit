@@ -44,6 +44,7 @@ ai-agent-kit/
 │   ├── ai-engineering-stack-access.md      # AI 工程实践 · 技术栈接入规范（5 栈 × 7 段）
 │   ├── ai-engineering-verification.md      # AI 工程实践 · 验证层规范（证据分档 E0–E3）
 │   ├── ai-engineering-metrics-governance.md # AI 工程实践 · 度量与治理
+│   ├── ai-engineering-architecture-review.md # AI 工程实践 · 架构合理性评估规范（6 维 + 5 参考架构）
 │   ├── eval-framework.md                   # 评测体系定稿（五层过滤 + 五维 rubric）
 │   ├── agent-definition-methodology.md     # 智能体定义方法论（元层：如何快速定义一个新智能体，七维框架 + 统一辨证语言）
 │   ├── agent-definition-template.md        # 智能体定义模板（七维填空 + 评测捆绑 + 数字人实填样例）
