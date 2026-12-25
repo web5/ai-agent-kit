@@ -3,6 +3,7 @@
 | 版本 | 日期 | 变更 |
 |---|---|---|
 | 1.0.0 | 2026-10-15 | 从 web_system（`docs/ui/design-system.md` v1.0 + `.codebuddy/skills/design-reviewer/`）抽离入驻 `experts/`。判据 76 条整体搬入不脱敏；新增 `PROFILE.md`（七维画像）与 `ADOPT.md`（接入指南）；去除 web_system 专属的 CI 路径硬编码，改为 ADOPT.md 可配置接线 |
+| 1.2.0 | 2026-12-25 | 新增判据 **T1–T2（提示与图标）**：解释性说明收进 helper（info 图标 + tooltip），不得平铺常驻；设计规范 / 原型给了 icon 的按钮不得只剩文字；icon 用设计系统图标集（禁 emoji）、icon-only 必须 aria-label + title。检查清单新增 O 节；反模式新增 2 条 |
 | 1.1.0 | 2026-10-16 | **修复判据引用断链**：① 连带搬入 `references/design.md`（admin 系判断层，原 `docs/ui/design.md`，102 行）——消除判据正文 8 处断链引用；② 未搬入的外部物（`tokens.ts` / `app.wxss` / 两个 RULE.mdc / `ui-design-spec.html`）改为**角色化引用 + 原值标注**，并在 `ADOPT.md` 新增 **§2.5 引用源映射表**；③ `SKILL.md` 新增「引用缺失处理协议」（可达性检查 + 四类缺失降级规则 + 不静默跳过等三条铁律）；④ 修正 checklist / report-template 对 `docs/ui/*` 的自引用为同目录相对引用 |
 
 ---
