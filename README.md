@@ -26,7 +26,8 @@ ai-agent-kit/
 │   ├── code-explore/           #   代码库探索（索引优先/影响面分析）
 │   ├── user-memory/            #   用户偏好与项目上下文记忆
 │   ├── karpathy-llm-wiki/      #   资产维护型能力：raw/→wiki/ 知识库的建与维护（Ingest/Query/Lint）
-│   └── capability-consolidation/ #  能力沉淀与承载形态判据（提示词/技能/工具/脚本/服务/门禁）
+│   ├── capability-consolidation/ #  能力沉淀与承载形态判据（提示词/技能/工具/脚本/服务/门禁）
+│   └── thinking-meta/          #   思考元技能：15 条思考动作 + 元认知，3/7/15 分级
 ├── rules/
 │   └── general/                # 通用红线规则（5 条，方法论级）
 │       ├── 01-loop-workflow.md
@@ -86,6 +87,7 @@ ai-agent-kit/
 | **产出纪律** | Karpathy | 这一笔代码怎么写才不跑偏 | [`AGENT.md`](AGENT.md) §产出纪律 + [`references/code-discipline.md`](references/code-discipline.md) |
 | **工程纪律** | Superpowers | 这个工程动作怎么做才对 | `skills/` 内实体（TDD / 调试 / 完成验证门 / 增量重构 / 并行分派 / worktree / 请审接审） |
 | **协作主干** | Anthropic | 任务怎么组织、判据怎么定、人在哪审 | `skills/rd-digital-agent` + 12 子技能 + `rules/general/01–05` |
+| **思考元技能** | 苏格拉底 / 第一性原理 / 芒格 + 本工作区 | 怎么想、怎么判断 | [`skills/thinking-meta`](skills/thinking-meta/SKILL.md)（15 条 + 元认知，3/7/15 分级） |
 | **资产维护型能力** | Karpathy（llm-wiki） | 一类**持久资产**（知识库 / 记忆）怎么建与维护 | [`skills/karpathy-llm-wiki`](skills/karpathy-llm-wiki/SKILL.md)（`raw/`→`wiki/` 知识库）、`skills/user-memory`、[`skills/capability-consolidation`](skills/capability-consolidation/SKILL.md)（能力沉淀与形态选型） |
 
 结构：`协作主干（阶段 / 判据 V1…Vn / 人审）→ 命中工程纪律 → 所有代码产出受产出纪律约束`。判据的定义归主干、执行归工程纪律、可验证性归产出纪律，三者分工不重叠。

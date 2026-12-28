@@ -29,7 +29,7 @@ done
 for d in skills/*/; do
   s=$(basename "$d")
   case "$s" in
-    rd-digital-agent|rd-brainstorm|rd-plan|rd-execute|rd-review|ux-prototype-designer|systematic-debugging|incremental-refactoring|code-explore|tech-review|user-memory|requirement-translation|test-verification|karpathy-llm-wiki|md-flashcards|resume-pdf-pipeline|architecture-design-review|capability-consolidation) ;;
+    rd-digital-agent|rd-brainstorm|rd-plan|rd-execute|rd-review|ux-prototype-designer|systematic-debugging|incremental-refactoring|code-explore|tech-review|user-memory|requirement-translation|test-verification|karpathy-llm-wiki|md-flashcards|resume-pdf-pipeline|architecture-design-review|capability-consolidation|thinking-meta) ;;
     *) echo "::error::孤儿 skill：$s 未被任何决策树/用例引用"; fail=1 ;;
   esac
 done
