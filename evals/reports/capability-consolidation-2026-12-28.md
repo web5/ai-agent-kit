@@ -37,3 +37,9 @@
 
 - 合并判定：可合并（结构层已验证；行为分数未采集）
 - 下一轮 intent：配置 AGENT_CMD 后重跑 L2 全量（含新 R32–R34）
+
+## 追加：v0.2.0 外部对照（同日）
+
+- 对照 Lauren Tan（SpaceX AI）公开演讲要点、Anthropic《Skills explained》《Building agents with Agent Skills》、OpenAI《Shell、技能与压缩》、Sarvam 指南后修订：先看确定性层、沉淀前五问、同一个错不提醒第二遍、先跑通一次再自动化、技能按需加载（判断 / scripts / references）。
+- L1 重跑：`bash scripts/check-structure.sh` 通过。
+- 行为层仍未采集。

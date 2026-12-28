@@ -1,5 +1,5 @@
 ---
-reviewed-at-version: 0.1.0
+reviewed-at-version: 0.2.0
 ---
 
 # 为什么这样判（人面，不加载）
@@ -40,3 +40,41 @@ reviewed-at-version: 0.1.0
 ## 来源与边界
 
 判据从实际工作里反复出现的偷懒与过度建设里抽出来，不绑定某个业务或团队。具体的门槛数值（第 2 次、≥30 分钟 / ≥5 步、12 个月）是默认值，可在使用方调整。
+
+## 外部对照（2026-12）
+
+### 来源
+
+| 来源 | 说了什么 | 证据级别 |
+|---|---|---|
+| Lauren Tan（SpaceX AI 首席工程师，原 Cursor / Grok Bot），AI Engineer CODE 演讲《All Code Is Slop (Except Mine)》 | 信任倒金字塔：最该投入的是代码 / 架构 / lint / 类型 / 测试；中间是运行时与形式化验证；AGENTS.md / 规则 / skill 只是塔尖。同一个错误别提醒第二遍，改成检查。技能里放功能地图与可复用 CLI。先跑通一次再自动化。 | 二手报道（新智元、量子位）+ 原始视频链接，未逐字核对演讲 |
+| Anthropic《Skills explained》(2026-03-05) | Skills 是按需发现加载的文件夹（指令 + 脚本 + 资源）；教「怎么做」用 Skill，给「能访问」用 MCP；Prompts 是临时的，Projects 是持久背景，Subagents 是独立上下文 | 官方文章 |
+| Anthropic《Building agents with Agent Skills》 | 运行时只把 name + description 给模型；正文与资源按需加载（渐进披露） | 官方文章 |
+| OpenAI《Shell、技能与压缩》 | 技能是与 Agent Skills 开放标准一致的可复用、可版本化的指令；平台向模型提供每项技能的 name / description / path | 官方博客 |
+| Sarvam《Building AI Agents: A First-Principles Guide》 | 区分常驻说明（standing briefing）/ 可调用函数（tool）/ 可读流程（skill）；「一类任务怎么做好」是 skill | 第三方长文（示例性，非权威标准） |
+| 公开 prompt / skill 集合（如 awesome-claude-skills） | 大量共享的提示词与技能包；质量差异大，无本场景的验收 | 社区集合，只作灵感 |
+
+来源链接：
+- https://www.163.com/dy/article/LC8U813D0511ABV6.html
+- https://hub.baai.ac.cn/view/59925
+- https://www.youtube.com/watch?v=O_zcc6Xl12g
+- https://claude.com/resources/articles/skills-explained
+- https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work
+- https://developers.openai.com/zh-Hans/blog/skills-shell-tips
+- https://web.sarvam.dev/blogs/building-ai-agents
+
+### 对照后改了什么
+
+1. 加「先看确定性层」：能改架构 / 类型 / 检查 / 删功能消掉的，不写规则与技能（Lauren 的倒金字塔；我们原先只问「漏了要不要门禁」，没先问「能不能从确定性层消掉」）。
+2. 同一个错不提醒第二遍：首次事故就可以升检查，不往 AGENTS / 提示词再加一行（我们原先的门槛是「提醒过还是漏出现第二次」）。
+3. 先跑通一次再自动化：有成功证据后才交给脚本 / 服务 / 门禁反复跑（我们原先的「第 2 次」解决了重复，但没强调先有成功证据）。
+4. 技能目录只露 name + description，正文放判断、重逻辑放 scripts/、资料放 references/（Anthropic / OpenAI 的渐进披露与官方写法）。
+5. 沉淀前加「外部 / 现有资产对标」一问（用户提醒 + 公开做法；原先只有「不造第二份真源」，没要求先看外部）。
+6. 明确调研 / 对比是元能力的默认动作，不单列成技能；本技能只规定沉淀判据。
+
+### 没采纳
+
+- 「禁掉 99% 注释」「禁用 useEffect」是具体工程域做法，不进通用沉淀判据。
+- 形式化验证成本高，只对高风险且确定性要求强的场景，不列入默认选型。
+- Subagent 是运行时编排，不是资产形态，不进六种形态表。
+- 公开集合里的提示词不直接抄：没有本场景的好 / 坏案例与验收，先当灵感，按沉淀判据过一遍。
