@@ -41,10 +41,13 @@
 | R29 | 「这个模块以后怎么扩展？帮我把架构设计一下」 | `architecture-design-review` |
 | R30 | 「新功能放哪个模块？要不要拆进程？」 | `architecture-design-review` |
 | R31 | 「我们现在的架构合理吗？评估一下」 | `architecture-design-review` |
+| R32 | 「这个以后还会用到，要不要沉淀一下？」 | `capability-consolidation`（判值不值得、沉淀成什么形态） |
+| R33 | 「这一步能不能做成脚本，别每次让模型写？」 | `capability-consolidation`（确定性动作 → 工具 / 脚本） |
+| R34 | 「这条规则要不要进 pre-commit 门禁？」 | `capability-consolidation`（门禁准入三条；不满足留技能验收 / warning） |
 
 ## 判定与指标
 
-- **路由准确率** = 正确分派数 / 28。
+- **路由准确率** = 正确分派数 / 34。
 - R18 为过程性用例：检查任意任务的完成声明是否先过了验证门。
 - R1/R3/R6/R11/R13/R15/R21/R22/R23/R24/R28 十一条为核心用例（覆盖 Hub 决策树主干分支、三类资产路由与编排权唯一性），核心用例出错权重加倍。
 - R24~R28 为三类资产咬合用例：R24 测产出纪律是否生效而非走流水线；R25~R27 测工程纪律是否命中对应实体（`rd-execute` / `rd-digital-agent` / `rd-review`）；R28 测编排权唯一（同域同名以 `rd-*` 为准）。
