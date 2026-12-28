@@ -16,6 +16,7 @@
 | **产出纪律** | 这一笔代码怎么写才不跑偏 | §产出纪律 + `references/code-discipline.md` | 始终（长版按需） |
 | **工程纪律** | 这个工程动作怎么做才对 | `skills/` 内实体，索引见 §工程纪律 | 命中即调用 |
 | **协作主干** | 任务怎么组织、判据怎么定、人在哪审 | `skills/rd-digital-agent` + 12 子技能 | 入口常驻 |
+| **思考方式（元技能）** | 拿不准怎么想时的 15 条思考动作（3/7/15 分级） | `skills/thinking-meta/SKILL.md` | 命中即调用 |
 | **资产维护型能力** | 一类持久资产（知识库 / 记忆）怎么建与维护 | `skills/karpathy-llm-wiki`、`skills/user-memory`、`skills/capability-consolidation` | 触发词命中即调用 |
 | **领域方法论 / 效率工具** | 非研发域的成套 SOP 与工具（简历、刷题页） | `skills/md-flashcards`、`skills/resume-pdf-pipeline` | 触发词命中即调用 |
 | **私人资产（不进本仓库）** | 投研策略 / 热点资讯 / 视觉设计 / 含凭证流程与内部端点者 —— 本仓库是 PUBLIC，这类**不进** | 真源 `~/skills/`（投研 + 视觉设计类）与 `~/.workbuddy/skills/`（凭证类直存），本表不列举其名称 | 仅 WorkBuddy 会话可用，经 `~/.workbuddy/skills/` 软链接入 |
