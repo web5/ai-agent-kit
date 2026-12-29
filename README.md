@@ -89,7 +89,8 @@ ai-agent-kit/
 | **工程纪律** | Superpowers | 这个工程动作怎么做才对 | `skills/` 内实体（TDD / 调试 / 完成验证门 / 增量重构 / 并行分派 / worktree / 请审接审） |
 | **协作主干** | Anthropic | 任务怎么组织、判据怎么定、人在哪审 | `skills/rd-digital-agent` + 12 子技能 + `rules/general/01–05` |
 | **思考元技能** | 苏格拉底 / 第一性原理 / 芒格 + 本工作区 | 怎么想、怎么判断 | [`skills/thinking-meta`](skills/thinking-meta/SKILL.md)（15 条 + 元认知，3/7/15 分级） |
-| **资产维护型能力** | Karpathy（llm-wiki） | 一类**持久资产**（知识库 / 记忆）怎么建与维护 | [`skills/karpathy-llm-wiki`](skills/karpathy-llm-wiki/SKILL.md)（`raw/`→`wiki/` 知识库）、`skills/user-memory`、[`skills/capability-consolidation`](skills/capability-consolidation/SKILL.md)（能力沉淀与形态选型） |
+| **能力沉淀** | 本工作区（对照 Lauren Tan / Anthropic） | 同一件事或同一个错**重复出现**时：值不值得沉淀、做成提示词 / 技能 / 工具 / 脚本 / 服务 / 门禁；触发词：重复出现、同一个错第二次、要不要沉淀、做成 skill 还是脚本、固化流程 | [`skills/capability-consolidation`](skills/capability-consolidation/SKILL.md)（能力沉淀与形态选型） |
+| **资产维护型能力** | Karpathy（llm-wiki） | 一类**持久资产**（知识库 / 记忆）怎么建与维护 | [`skills/karpathy-llm-wiki`](skills/karpathy-llm-wiki/SKILL.md)（`raw/`→`wiki/` 知识库）、`skills/user-memory` |
 | **提示词维护** | Lauren Tan（no-prose / pstack） | Agent 常驻提示词怎么瘦身、怎么验证 | [`skills/agent-prompt-slim`](skills/agent-prompt-slim/SKILL.md)（本地适配，手动调用） |
 
 结构：`协作主干（阶段 / 判据 V1…Vn / 人审）→ 命中工程纪律 → 所有代码产出受产出纪律约束`。判据的定义归主干、执行归工程纪律、可验证性归产出纪律，三者分工不重叠。
