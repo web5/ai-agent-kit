@@ -3,6 +3,8 @@ name: capability-consolidation
 description: 判断一次做法值不值得沉淀成长期资产、以及该沉淀成什么形态——提示词 / 技能 / 工具 / 脚本 / 服务 / 门禁。触发：同一件事或同一个错重复出现、同一个错第二次、要不要沉淀、该做成 skill 还是脚本/工具/服务、要不要上门禁、沉淀判据、固化流程、把这次经验写下来。
 version: 0.2.1
 kind: capability
+status: active
+owner: 老板
 ---
 
 # 能力沉淀与承载形态判据

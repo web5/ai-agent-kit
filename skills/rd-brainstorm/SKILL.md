@@ -2,6 +2,8 @@
 name: rd-brainstorm
 description: 方案探索 Agent — 需求模糊、跨模块改动时，给出 2-4 个可行方案选项并对比推荐。触发：帮我设计、给个方案、怎么做、架构怎么设计。
 version: 1.0.0
+status: active
+owner: 老板
 ---
 
 # 🧠 Brainstorm Agent（方案探索）

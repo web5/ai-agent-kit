@@ -4,6 +4,8 @@ description: 架构设计与合理性评估 — 用优秀架构师的思考方�
 version: 0.1.0
 kind: capability
 loads: references/architecture-card.md, references/adr-template.md
+status: active
+owner: 老板
 ---
 
 # 🏛️ 架构设计与合理性评估（architecture-design-review）

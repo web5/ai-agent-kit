@@ -5,6 +5,8 @@ version: 1.3.0
 rationale: RATIONALE.md
 checks: 无（机检 `scripts/check-demo-panel.mjs` + 质检清单 `references/ux-review-checklist.md`，人工/AI 逐条过；可并入性见 `references/proto-adoption.md`）
 loads: references/prototype-common.md, references/demo-control-panel.md, references/proto-adoption.md, references/ux-review-checklist.md
+status: active
+owner: 老板
 ---
 
 > 设计理由 / 返工教训见 [`RATIONALE.md`](RATIONALE.md)（人面，按需加载，不在执行路径上）。

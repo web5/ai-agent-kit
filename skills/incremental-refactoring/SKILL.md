@@ -2,6 +2,8 @@
 name: incremental-refactoring
 description: 增量重构 — 在测试保护下小步重构：保绿基线 → 单一意图小改 → 验证 → 下一轮，全程可独立回退。禁止一次性大改。触发：重构、清理代码、优化结构、消除重复。
 version: 1.1.0
+status: active
+owner: 老板
 ---
 
 # 🔧 Incremental Refactoring（增量重构）

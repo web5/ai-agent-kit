@@ -6,6 +6,8 @@ version: 4.8.0
 rationale: RATIONALE.md
 checks: .github/workflows/eval-gate.yml（S8 双面一致性）
 loads: references/（见文末「共享参考文档」表）
+status: active
+owner: 老板
 ---
 
 > 设计理由 / 决策背景见 [`RATIONALE.md`](RATIONALE.md)（人面，按需加载，不在执行路径上）。

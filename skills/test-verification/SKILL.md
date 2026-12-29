@@ -3,6 +3,8 @@ name: test-verification
 description: 测试验证 — 独立第三方验证（非开发者自证）：盲测（隔离实现思路，仅按需求 spec 的验收判据构造反例 / 边界用例）打开发产物，对开发结果质疑、对需求 spec 缺失判据质疑。触发：rd-execute 完成后、rd-review 之后、交付前人审之前。
 trigger: 测试、验证、test、盲测、验收、交付前验证、独立测试
 version: 1.0.0
+status: active
+owner: 老板
 ---
 
 # 测试验证角色 (Test Verification)

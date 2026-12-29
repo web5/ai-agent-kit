@@ -5,6 +5,8 @@ whenToUse: "用户说提示词瘦身、AGENTS.md 太长、规则太多、上下�
 version: 0.1.0
 kind: capability
 disable-model-invocation: true
+status: active
+owner: 老板
 ---
 
 # agent-prompt-slim

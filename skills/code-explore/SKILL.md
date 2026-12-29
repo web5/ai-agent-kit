@@ -2,6 +2,8 @@
 name: code-explore
 description: 代码库探索 — 理解陌生代码/定位实现时，遵循「先索引后细节、语义优先、批量并行、按需加载」，用最小上下文建立正确理解。触发：这个项目怎么组织、X 在哪实现、读懂某模块、梳理调用关系。
 version: 1.0.0
+status: active
+owner: 老板
 ---
 
 # 🗺️ Code Explore（代码库探索）

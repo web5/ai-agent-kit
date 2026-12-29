@@ -3,6 +3,8 @@ name: requirement-translation
 description: 需求转换 — 把用户模糊/原始意图转成结构化、可验证的需求 spec（含 EARS 验收判据、边界反例、待确认项）。是"意图→spec"锚点，下游开发与测试对其质疑。触发：模糊需求、"我要个X"、需求澄清、意图确认后、rd-brainstorm 探索方案之前。
 trigger: 需求、意图、澄清、我要个、想做个、转换成需求、需求 spec
 version: 1.0.0
+status: active
+owner: 老板
 ---
 
 # 需求转换角色 (Requirement Translation)

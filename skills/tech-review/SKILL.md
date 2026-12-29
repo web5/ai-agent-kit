@@ -3,6 +3,8 @@ name: tech-review
 description: 方案审查 — 对重大设计决策进行多维度审查。当涉及结构/方案选型、信息结构设计、对外交付物设计、安全方案、发布方案、重构方案等需要确认的技术或业务决策时加载。
 trigger: 选型、结构、信息、交付物、安全、发布、重构、方案
 version: 1.1.0
+status: active
+owner: 老板
 ---
 
 # 技术方案评审 (Tech Review / Design Review)

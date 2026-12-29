@@ -2,6 +2,8 @@
 name: systematic-debugging
 description: 系统化调试 — 遇到 bug/测试失败/意外行为时，按「读全错误 → 最小复现 → 假设验证 → 修复回归」四阶段执行，禁止「报错即改」。触发：报错、有 bug、测试失败、为什么不生效。
 version: 1.1.0
+status: active
+owner: 老板
 ---
 
 # 🐛 Systematic Debugging（系统化调试）

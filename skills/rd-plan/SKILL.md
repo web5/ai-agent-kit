@@ -5,6 +5,8 @@ version: 1.2.1
 rationale: RATIONALE.md
 checks: .github/workflows/eval-gate.yml（S7 验证判据表 + S8 双面一致性）
 loads: references/thinking-checklist.md
+status: active
+owner: 老板
 ---
 
 > 设计理由 / 决策背景 / 反例见 [`RATIONALE.md`](RATIONALE.md)（人面，按需加载，不在执行路径上）。

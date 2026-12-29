@@ -3,6 +3,8 @@ name: resume-pdf-pipeline
 description: 将求职简历 markdown 一键转为 A4 专业排版 PDF（投递版）。内置简历专用 CSS（深蓝主色 + 橙色点缀 + 技术标签 chips + 求职意向高亮 + 章节色条），自动处理联系方式表格净化、短标签横向化、v2 草稿类带内部批注的投递净化。适用于需要快速把 markdown 简历转成可直接投递的 PDF、或批量生成多方向简历 PDF（前端架构师 / AI 智能体 / AI 方案顾问等）。当用户要求"把简历 markdown 转 PDF"、"生成简历投递版"、"批量出多份简历 PDF"时触发本技能。
 agent_created: true
 version: 1.0.0
+status: active
+owner: 老板
 ---
 
 # 简历 markdown → A4 投递 PDF 流水线

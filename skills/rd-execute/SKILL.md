@@ -5,6 +5,8 @@ version: 1.4.0
 rationale: RATIONALE.md
 checks: .github/workflows/eval-gate.yml（S7 完成验证门 + S8 双面一致性）
 loads: references/test-strategy.md
+status: active
+owner: 老板
 ---
 
 > 设计理由 / 失败案例 / 反模式出处见 [`RATIONALE.md`](RATIONALE.md)（人面，按需加载，不在执行路径上）。

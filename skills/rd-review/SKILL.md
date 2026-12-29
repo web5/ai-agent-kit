@@ -2,6 +2,8 @@
 name: rd-review
 description: 代码审查 Agent — execute 完成后自动运行，检查 lint、测试、遗留调试代码、未覆盖边界。触发：审查、检查代码、review、代码写完了。
 version: 1.2.0
+status: active
+owner: 老板
 ---
 
 # 🔍 Review Agent（代码审查）

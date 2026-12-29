@@ -3,6 +3,8 @@ name: md-flashcards
 description: 把 Markdown 题库/笔记/面试材料转成可交互刷题卡片 HTML（本地搜索 + 掌握进度 localStorage + 打印自动展开）；若 md 含代码块，可用 Node 自动跑语法校验与单元测试。当用户说「把这份 md 做成刷题卡片」「面试/复习刷题页」「从笔记生成问答卡片」时使用。
 agent_created: true
 version: 1.0.0
+status: active
+owner: 老板
 ---
 
 # md-flashcards：Markdown → 可交互刷题卡片

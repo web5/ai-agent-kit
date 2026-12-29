@@ -3,6 +3,8 @@ name: user-memory
 description: 用户记忆档案 — 记录项目上下文、设计偏好、决策习惯，帮助 AI 在后续对话中更快对齐用户意图。每次重大决策后自动更新。
 trigger: 自动加载（用户偏好和项目上下文）
 version: 1.1.0
+status: active
+owner: 老板
 ---
 
 # 用户记忆档案
