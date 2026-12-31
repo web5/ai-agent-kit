@@ -22,3 +22,28 @@
 - 状态并排截图（不只默认态）；真实点击进入 / 返回 / 预填 / 去注册 / 390px 移动端。
 - 改过数值后全部截图与标签一起重生成，避免状态图标注过期；核对同一事实只有一个数值口径。
 - 交互多、分支多但只做一版 = 未对齐方向；先补流程 / 参考 / 3 方向，再进细节。
+
+## 自动一致性检查（通用脚本）
+
+`scripts/check-ui-consistency.mjs` 用一份配置校验多状态原型；把容易反复的视觉回归变成阻断式检查。
+
+```bash
+PLAYWRIGHT_MODULE=/path/to/node_modules/playwright \
+  node skills/ux-prototype-designer/scripts/check-ui-consistency.mjs design-spec.json
+```
+
+配置（原型同目录的 `design-spec.json`，`checks` 段）：
+
+- `html` / `show` / `states` / `selectors`：页面、全局状态切换函数（如 `show(id)`）、状态列表、选择器。
+- `expect.containerHeight`：所有状态容器高度一致。
+- `expect.groups`：一组状态的锚点（标题 / 折角）顶边一致。
+- `expect.anchorSize / anchorAria / anchorInScreen`：锚点尺寸、aria-label、相对 state 定位。
+- `expect.switchStates + switchGap`：切换链接紧贴主按钮下方。
+- `expect.size`：二维码等尺寸目标。
+- `expect.forbiddenCount`：禁止元素（如 tip）数量。
+- `expect.focus`：聚焦线宽 + 品牌色 + 无叠加阴影。
+- `expect.animation`：禁用动画后锚点位置不变。
+- `expect.mobile`：窄屏隐藏锚点、无横向溢出。
+- `expect.label`：状态图标签来源必须含 spec 值（例如 `spec.qrSize`）。
+
+实跑（2026-12-31）：登录原型 V2.12 配置 `PASS 45 · FAIL 0`，配置样例见 `30-任务产物/2026-12-31-登录注册设计三版/design-spec.json`。
