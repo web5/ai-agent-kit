@@ -1,10 +1,10 @@
 ---
 name: ux-prototype-designer
 description: UX 原型交互设计师 — 独立于产品（判断做不做）与前端（编码落地）的设计角色：把已对齐的需求设计成可点击交互 HTML 原型稿（信息架构 / 交互模式 / 状态矩阵 / 视觉 token），覆盖桌面 Web / 移动 H5 / App / 小程序 / 定制落地页等目标端（HTML 模拟壳），过独立交互质检后交人确认。触发：原型稿生成、交互怎么设计、页面信息架构、做个可点击的稿看看、小程序/H5/App/落地页先看交互、rd-plan 判定需要原型稿；也覆盖用户直接用「微调措辞」提 UI 改动（间距/太丑/隐藏/挪/颜色/字号/换行/视觉微调/交互调整）——此类措辞同样应先回到原型稿，不直接改 WXML/WXSS/Vue。出稿/改稿均须带原型演示控件（场景包 / 角色 / 数据态切换，规格见 references/demo-control-panel.md；机检 scripts/check-demo-panel.mjs）。
-version: 1.3.0
+version: 1.4.0
 rationale: RATIONALE.md
 checks: 无（机检 `scripts/check-demo-panel.mjs` + 质检清单 `references/ux-review-checklist.md`，人工/AI 逐条过；可并入性见 `references/proto-adoption.md`）
-loads: references/prototype-common.md, references/demo-control-panel.md, references/proto-adoption.md, references/ux-review-checklist.md
+loads: references/prototype-common.md, references/demo-control-panel.md, references/proto-adoption.md, references/ux-review-checklist.md, references/multi-state-design.md
 status: active
 owner: 老板
 ---
@@ -75,6 +75,7 @@ owner: 老板
    - 信息架构 / 页面流程？→ 可先低保真
    - 视觉与交互细节？→ 高保真
    （默认高保真；架构完全未定时先低保真对齐再升级）
+   - **交互多 / 分支多**（多方式登录、注册 / 找回、状态流转）：先问清或列出主流程 / 分支 / 异常 / 未定义项 → 找 2–3 个成熟产品参考（看机制不抄皮）→ 出 3 个有区分度的方向确认 → 再做细节
   ↓
 2. 信息架构梳理：页面清单 + 跳转关系（每个入口可达、有返回路径）
   ↓
@@ -120,6 +121,7 @@ owner: 老板
 - 单图标走 `icon-design-pipeline`（SVG 唯一真源 + 显示尺寸反推），不在本角色内生成。
 - helper 说明收 icon tip、按钮 icon 不得省（T1–T2）；规格书的「提示与图标」节必须写清 icon / 触发 / 文案 / `aria-label`。
 
+> 多分支 / 多状态设计（先问清流程、看参考、出 3 个方向；换状态不换骨、阴影有归属、隐藏入口可返回、关键路径走心智位置）→ [`references/multi-state-design.md`](references/multi-state-design.md)
 ## 独立交互质检（本角色的质量门）
 
 - 清单：`references/ux-review-checklist.md`（信息架构 / 任务流闭环 / 状态矩阵 / 视觉 token / 可用性 / 可访问性基线 / 与规格书一致性 / 目标端一致性 / 未定义默认项显式标注）
